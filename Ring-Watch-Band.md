@@ -10,3 +10,12 @@
 > * Both metal watch cases and watch straps incorporating metal parts can sometimes cause [contact dermatitis](https://en.wikipedia.org/wiki/Contact_dermatitis) in susceptible individuals.[[4]](https://en.wikipedia.org/wiki/Watch_strap#cite_note-4) Special anti-allergy watch straps, like a NATO style watch strap, which shield the skin from exposure to metal parts, are available for people with this type of dermatitis."
 * Types
 > * [Wikipedia for Watch Strap Types](https://en.wikipedia.org/wiki/Watch_strap#Watch_strap_types)
+
+
+- Keyword Search Engine through Duck Duck Go
+- "expansion link watch band history"
+- > https://theoandharris.com/watch-101-what-is-an-expansion-bracelet/
+- Spiedel - Twist-o-flex
+- Website: https://speidel.com/
+- https://en.wikipedia.org/wiki/Speidel
+- https://en.wikipedia.org/wiki/Speidel#The_'Twist-O-Flex'_Bracelet
